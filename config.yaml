@@ -1,0 +1,14 @@
+threads:
+- name: default1
+  timeout: 1s
+  command:
+  - sh
+  - -c
+  - |
+    set -ex
+    date > /tmp/data.txt
+- name: default2
+  command:
+  - tail
+  - -f
+  - /tmp/data.txt
