@@ -26,7 +26,7 @@ import (
 	"github.com/maksim-paskal/k8s-supervisord/internal"
 	"github.com/maksim-paskal/k8s-supervisord/pkg/manager"
 
-	"gopkg.in/yaml.v2"
+	"go.yaml.in/yaml/v3"
 )
 
 func main() {
