@@ -9,7 +9,7 @@ test:
 	go fmt ./cmd/... ./pkg/... ./internal/...
 	go vet ./cmd/... ./pkg/... ./internal/...
 	go test --race -coverprofile coverage.out ./cmd/... ./pkg/...
-	go run github.com/golangci/golangci-lint/cmd/golangci-lint@latest run -v
+	go run github.com/golangci/golangci-lint/v2/cmd/golangci-lint@latest run -v
 
 build:
 	docker build --pull --push --platform=linux/amd64,linux/arm64 -t $(image) .
@@ -21,4 +21,4 @@ clean:
 	kubectl delete -f ./example/test-deployment.yaml
 
 release:
-	go run github.com/goreleaser/goreleaser@latest release --clean --skip=validate --snapshot
+	go run github.com/goreleaser/goreleaser/v2@latest release --clean --skip=validate --snapshot

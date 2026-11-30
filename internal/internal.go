@@ -21,7 +21,7 @@ import (
 	"github.com/maksim-paskal/k8s-supervisord/pkg/web"
 
 	"github.com/pkg/errors"
-	"gopkg.in/yaml.v2"
+	"go.yaml.in/yaml/v3"
 )
 
 func NewApplication() *Application {
